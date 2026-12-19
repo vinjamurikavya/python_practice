@@ -1,0 +1,14 @@
+list=[1,2,3,4,5]
+print(list)
+list[0]
+list[2]
+print(list[0])
+print(list[2])
+list.append(7)
+print(list)
+list.extend([8,9])
+print(list)
+list.remove(3)
+print(list)
+list.pop(4)
+print(list)
