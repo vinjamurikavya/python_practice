@@ -1,0 +1,39 @@
+s={22,34,56,99,24}
+print(s)
+#sets does not follow sequencing so indexing is not supported
+#s[2]
+#s[4]
+#print(s[2])
+#print(s[4])
+s.add(40)
+print(s)
+s.remove(99)
+print(s)
+#s.pop(2)
+#print(s)
+a=set("python")
+b=set("pycharm")
+print(a)
+print(b)
+print(a&b)
+print(a-b)
+print(a|b)
+print(a^b)
+num={5,6,7,8,9,10}
+print(len(num))
+S={10,20,30,40,50}
+print(30 in S)
+print(100 in S)
+numbers={10,20,30,40,50}
+numbers.discard(30)
+print(numbers)
+c={7,8,9,11}
+c.clear()
+print(c)
+a={1,2,3}
+b={1,2,3,4,5}
+print(a.issubset(b))
+print(b.issuperset(a))
+a={1,2,3}
+b={4,5,6}
+print(a.isdisjoint(b))
