@@ -11,6 +11,7 @@ Topics Covered
 - Operators
 - Lists and List Methods
 - Tuples and Tuple Methods
+- sets and sets methods
 - Functions
 
  Repository Structure
@@ -19,7 +20,8 @@ File| Description
 "hello.py"| First Python program
 "demo.py"| Python functions and mathematical operations
 "list.py"| List operations and methods
-"tuple.py"| Tuple operations and concepts
+"tuple.py"| Tuple operations and concept
+"set.py"| Set operations and concept
 
  My Learning Goals
 
