@@ -13,6 +13,7 @@ Topics Covered
 - Tuples and Tuple Methods
 - sets and sets methods
 - Functions
+- dictionary methods
 
  Repository Structure
 
