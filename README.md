@@ -8,6 +8,7 @@ Topics Covered
 
 - Python Basics
 - Variables and Data Types
+- variable storage
 - Operators
 - Lists and List Methods
 - Tuples and Tuple Methods
