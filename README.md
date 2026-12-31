@@ -16,6 +16,7 @@ Topics Covered
 - Functions
 - dictionary methods
 - swapping two variables
+- input from user
 
  Repository Structure
 
